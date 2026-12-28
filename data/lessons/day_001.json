@@ -1,0 +1,59 @@
+{
+  "day": 1,
+  "week": 1,
+  "is_review_day": false,
+  "date": "2026-12-28",
+  "philosopher": "Friedrich Nietzsche",
+  "theme_de": "Selbstüberwindung",
+  "theme_zh": "自我超越",
+  "quote_de": "Werde, der du bist.",
+  "quote_source": "Also sprach Zarathustra",
+  "quote_zh": "成為你自己。",
+  "plain_explanation_de": "Nietzsche sagt, dass wir nicht nur kopieren sollen, was andere tun. Wir müssen unsere eigenen Werte finden und aktiv entwickeln. Wahre Freiheit bedeutet, die eigene Persönlichkeit mutig zu formen.",
+  "plain_explanation_zh": "尼采認為，我們不應只是模仿他人。我們必須找到並積極培養自己的價值觀。真正的自由，意味著勇敢地塑造自己的個性。",
+  "grammar_points": [
+    {
+      "structure": "Imperativ (祈使句)",
+      "example_from_quote": "Werde, der du bist.",
+      "explanation_zh": "用於表達命令或強烈建議。動詞 werden 的第二人稱單數祈使句為 werde，去掉了字尾 -e 之後的詞幹。"
+    },
+    {
+      "structure": "Relativpronomen (關係代名詞)",
+      "example_from_quote": "der du bist",
+      "explanation_zh": "在此處 der 指代前面的對象，後接動詞變位。這能幫助學習者將兩個句子連接起來，使表達更精確。"
+    }
+  ],
+  "lexical_chunks": [
+    {
+      "chunk_de": "sich (Akk.) entwickeln",
+      "meaning_zh": "發展、成長",
+      "example_de": "Jeder Mensch muss sich individuell entwickeln.",
+      "example_zh": "每個人都必須個別地發展。"
+    },
+    {
+      "chunk_de": "die eigene Persönlichkeit (Akk.) formen",
+      "meaning_zh": "塑造自己的個性",
+      "example_de": "Er versucht, seine eigene Persönlichkeit zu formen.",
+      "example_zh": "他試圖塑造自己的個性。"
+    },
+    {
+      "chunk_de": "der Sinn des Lebens (Gen.)",
+      "meaning_zh": "生命的意義",
+      "example_de": "Was ist der Sinn des Lebens?",
+      "example_zh": "生命的意義是什麼？"
+    }
+  ],
+  "cross_cultural": {
+    "culture": "禪宗 (Zen-Buddhismus)",
+    "concept": "無我 (Anatta)",
+    "comparison_zh": "尼采強調「成為強大的自我」，而禪宗則追求「放下執著、回歸無我」。兩者看似相反，其實都要求個人徹底擺脫社會習俗的束縛。",
+    "contrast_sentence_de": "Während Nietzsche die Stärkung des Ichs betont, strebt der Zen-Buddhismus die Auflösung des Ichs an."
+  },
+  "micro_exercise": {
+    "prompt_zh": "請使用祈使句（Imperativ）將下列句子改寫為鼓勵的話語。",
+    "question_de": "Du wirst heute mutig. (改寫為祈使句)",
+    "answer_de": "Werde heute mutig!",
+    "explanation_zh": "將動詞 werde 移至句首，並將句尾改為感嘆號，即可構成祈使句。"
+  },
+  "generated_by": "gemini-3.1-flash-lite"
+}

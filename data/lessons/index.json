@@ -1,1 +1,13 @@
-{"days": [], "latest_day": 0}
+{
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "date": "2026-12-28",
+      "philosopher": "Friedrich Nietzsche",
+      "theme_de": "Selbstüberwindung",
+      "file": "day_001.json"
+    }
+  ],
+  "latest_day": 1
+}
