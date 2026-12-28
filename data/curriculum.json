@@ -1,0 +1,234 @@
+{
+  "total_weeks": 12,
+  "days_per_week": 7,
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "第一階段：生命的意志與自我挑戰",
+      "philosopher": "Friedrich Nietzsche",
+      "theme_de": "Selbstüberwindung",
+      "theme_zh": "自我超越",
+      "comparison_culture": "禪宗",
+      "comparison_concept": "無我與見性",
+      "focus_grammar": "祈使句 (Imperativ)、感嘆句與反身動詞",
+      "daily_angles": [
+        "成為你自己 (Werde, der du bist)",
+        "克服舒適圈與惰性",
+        "孤獨作為成長的養分",
+        "重塑價值觀與獨立思考",
+        "藝術與生命力的昇華",
+        "接受自身的脆弱與轉化",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 2,
+      "phase": "第一階段：生命的意志與自我挑戰",
+      "philosopher": "Friedrich Nietzsche",
+      "theme_de": "Ewige Wiederkunft",
+      "theme_zh": "永恆輪迴與命運之愛",
+      "comparison_culture": "印度哲學",
+      "comparison_concept": "輪迴 (Samsara) 與解脫",
+      "focus_grammar": "虛擬二式 (Konjunktiv II) 與假設句 (wenn... dann)",
+      "daily_angles": [
+        "假如這一生必須無限重複",
+        "命運之愛 (Amor Fati)",
+        "當下每一刻的重量",
+        "告别悔恨與過去",
+        "在限制中創造自由",
+        "肯定生命的全部（包含痛苦）",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 3,
+      "phase": "第一階段：生命的意志與自我挑戰",
+      "philosopher": "Arthur Schopenhauer",
+      "theme_de": "Wille und Leiden",
+      "theme_zh": "意志與痛苦",
+      "comparison_culture": "佛教",
+      "comparison_concept": "四聖諦（人生是苦與欲念）",
+      "focus_grammar": "比較級與最高級、因果連接詞 (weil, denn, da)",
+      "daily_angles": [
+        "人生在痛苦與無聊之間擺盪",
+        "盲目的生命意志 (Lebenswille)",
+        "慾望滿足後的空虛",
+        "同理心 (Mitleid) 的力量",
+        "藝術與音樂作為暫時的解脫",
+        "節制與放下 (Entsagung)",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 4,
+      "phase": "第一階段：生命的意志與自我挑戰",
+      "philosopher": "Johann Wolfgang von Goethe",
+      "theme_de": "Das Faustische",
+      "theme_zh": "浮士德精神",
+      "comparison_culture": "儒家",
+      "comparison_concept": "天行健，君子以自強不息",
+      "focus_grammar": "分離與不可分離動詞前綴、關係子句",
+      "daily_angles": [
+        "永不滿足的求知慾",
+        "行動勝於空談 (Im Anfang war die Tat)",
+        "錯誤作為人類前進的必然",
+        "內心雙重靈魂的拉扯",
+        "對當下美好的珍惜",
+        "創造與奉獻的終極意義",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 5,
+      "phase": "第二階段：理性的邊界與社會責任",
+      "philosopher": "Immanuel Kant",
+      "theme_de": "Was ist Aufklärung?",
+      "theme_zh": "何謂啟蒙？",
+      "comparison_culture": "宋明理學（王陽明）",
+      "comparison_concept": "致良知與獨立自省",
+      "focus_grammar": "名詞化結構 (Nominalisierung) 與第二格 (Genitiv)",
+      "daily_angles": [
+        "勇於使用自己的理智 (Sapere aude)",
+        "自我招致的未成年狀態",
+        "懶惰與怯懦如何阻礙思考",
+        "公領域與私領域的理性運用",
+        "從盲從權威到自主判斷",
+        "教育與思辨的長遠價值",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 6,
+      "phase": "第二階段：理性的邊界與社會責任",
+      "philosopher": "Immanuel Kant",
+      "theme_de": "Kategorischer Imperativ",
+      "theme_zh": "道德定言令式",
+      "comparison_culture": "儒家（孔子）",
+      "comparison_concept": "己所不欲，勿施於人",
+      "focus_grammar": "被動語態替代結構 (sich lassen, sein + zu + Infinitiv)",
+      "daily_angles": [
+        "行為準則能否成為普遍法則",
+        "把人當作目的，而非工具",
+        "義務 (Pflicht) 與喜好 (Neigung) 的區別",
+        "真正的自由是自律",
+        "說謊的道德難題",
+        "尊嚴 (Würde) 與價格的差異",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 7,
+      "phase": "第二階段：理性的邊界與社會責任",
+      "philosopher": "Karl Marx",
+      "theme_de": "Entfremdung",
+      "theme_zh": "異化與勞動",
+      "comparison_culture": "道家（莊子）",
+      "comparison_concept": "喪我與對機械之心的警惕",
+      "focus_grammar": "轉折連接詞 (obwohl, dennoch, während) 與被動語態",
+      "daily_angles": [
+        "人與勞動成果的疏離",
+        "當工作變成純粹的生存手段",
+        "人與人之間的競爭與商品化",
+        "科技與效率帶來的異化感",
+        "奪回對自己時間的掌控",
+        "真正的自由時間與自我實現",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 8,
+      "phase": "第二階段：理性的邊界與社會責任",
+      "philosopher": "Hannah Arendt",
+      "theme_de": "Banalität des Bösen",
+      "theme_zh": "平庸之惡與思考",
+      "comparison_culture": "墨家",
+      "comparison_concept": "兼愛與對盲從的反思",
+      "focus_grammar": "介詞與名詞搭配 (Funktionsverbgefüge)",
+      "daily_angles": [
+        "「不思考」本身帶來的危險",
+        "服從與道德責任的界線",
+        "公共空間 (Öffentlichkeit) 的重要性",
+        "獨立判斷力 (Urteilskraft)",
+        "多元性 (Pluralität) 是人類生存的條件",
+        "寬恕與重新開始 (Natalität)",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 9,
+      "phase": "第三階段：存在的真相與語言的迷宮",
+      "philosopher": "Martin Heidegger",
+      "theme_de": "Dasein und Tod",
+      "theme_zh": "此在與向死而生",
+      "comparison_culture": "道家",
+      "comparison_concept": "生死如齊與方生方死",
+      "focus_grammar": "德文複合名詞構詞法與分詞屬性 (Partizip I/II)",
+      "daily_angles": [
+        "被拋擲入這個世界 (Geworfenheit)",
+        "日常的「常人」(Das Man) 與從眾",
+        "向死而生 (Sein zum Tode)",
+        "焦慮 (Angst) 與恐懼 (Furcht) 的差別",
+        "本真性 (Eigentlichkeit) 的覺醒",
+        "時間性如何塑造當下的選擇",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 10,
+      "phase": "第三階段：存在的真相與語言的迷宮",
+      "philosopher": "Martin Heidegger",
+      "theme_de": "Die Frage nach der Technik",
+      "theme_zh": "對科技的追問",
+      "comparison_culture": "道家（老子）",
+      "comparison_concept": "返璞歸真與自然無為",
+      "focus_grammar": "情態動詞的客觀/主觀用法、長定語拆解",
+      "daily_angles": [
+        "科技不只是中立的工具",
+        "世界如何變成可計算的資源 (Bestand)",
+        "從「控制」轉向「順應」",
+        "泰然任之 (Gelassenheit)",
+        "在數位時代保持靈魂的空間",
+        "詩意地棲居 (Dichterisch wohnet der Mensch)",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 11,
+      "phase": "第三階段：存在的真相與語言的迷宮",
+      "philosopher": "Ludwig Wittgenstein",
+      "theme_de": "Grenzen der Sprache",
+      "theme_zh": "語言的界限",
+      "comparison_culture": "禪宗",
+      "comparison_concept": "不立文字，教外別傳",
+      "focus_grammar": "關係代名詞與指示代名詞 (derjenige, dessen, was)",
+      "daily_angles": [
+        "我的語言界限就是我的世界界限",
+        "對於不可言說者，必須保持沉默",
+        "詞語的意義在於它的使用",
+        "語言遊戲 (Sprachspiel)",
+        "哲學就像幫蒼蠅飛出捕蠅瓶",
+        "超越邏輯的神秘感 (Das Mystische)",
+        "週日回顧與綜合串聯"
+      ]
+    },
+    {
+      "week": 12,
+      "phase": "第三階段：存在的真相與語言的迷宮",
+      "philosopher": "Karl Jaspers",
+      "theme_de": "Grenzsituationen",
+      "theme_zh": "邊界情況與超越",
+      "comparison_culture": "儒家（孟子）",
+      "comparison_concept": "動心忍性，曾益其所不能",
+      "focus_grammar": "讓步與條件句、綜合高階 B2 句型",
+      "daily_angles": [
+        "什麼是邊界情況（死亡、苦難、內疚、抗爭）",
+        "在失敗 (Scheitern) 中遇見真實的自己",
+        "溝通 (Kommunikation) 是存在的基礎",
+        "哲學是「在路上」(Unterwegssein)",
+        "從科學知識走向人生智慧",
+        "12 週學習總結與未來展望",
+        "最終回顧與結業思考"
+      ]
+    }
+  ]
+}

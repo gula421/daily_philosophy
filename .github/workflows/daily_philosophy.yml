@@ -1,0 +1,42 @@
+name: Daily German Philosophy Generator
+
+on:
+  schedule:
+    # 每天 UTC 05:00 (CET 06:00 / CEST 07:00) 自動執行
+    - cron: '15 4 * * *'
+  workflow_dispatch: # 允許你在 GitHub 介面手動觸發測試
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install google-genai
+
+      - name: Run daily generator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/generate_daily.py
+
+      - name: Commit and push new lesson
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: add daily German philosophy lesson"
+            git push
+          else
+            echo "No changes to commit."
+          fi

@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#1e293b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>德文哲學每日微學習</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-muted: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #334155;
+      --accent-soft: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --success: #047857;
+      --success-soft: #ecfdf5;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 16px 88px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .stats {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+    .pill.streak {
+      color: #b45309;
+      background: #fffbeb;
+      border-color: #fde68a;
+    }
+
+    /* Controls bar */
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+      background: var(--surface);
+      padding: 8px 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .nav-bar select {
+      flex: 1;
+      min-width: 0;
+      padding: 6px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-muted);
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    button {
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+      font-size: 0.85rem;
+      border-radius: 8px;
+      transition: background 0.15s, transform 0.08s;
+    }
+    button:active { transform: scale(0.98); }
+    .btn-icon {
+      background: var(--surface-muted);
+      color: var(--accent);
+      padding: 6px 10px;
+      font-weight: 600;
+    }
+    .btn-icon:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .btn-tts {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 6px 12px;
+      font-weight: 600;
+    }
+    .btn-tts:hover { background: #dbeafe; }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .badge.review {
+      background: #fae8ff;
+      color: #86198f;
+    }
+    .theme-title {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+    .quote-de {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.4rem;
+      line-height: 1.45;
+      margin: 0 0 8px;
+      color: var(--text);
+    }
+    .quote-source {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    /* Hidden Translation / Reveal */
+    .reveal-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+      border: 1px dashed #cbd5e1;
+      cursor: pointer;
+      user-select: none;
+    }
+    .reveal-box .hint {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+    .reveal-box .content {
+      display: none;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .reveal-box.revealed {
+      border-style: solid;
+      border-color: var(--border);
+      background: #f8fafc;
+      cursor: default;
+    }
+    .reveal-box.revealed .hint { display: none; }
+    .reveal-box.revealed .content { display: block; }
+
+    /* Section Headings */
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 0 12px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Explanation */
+    .plain-de {
+      font-size: 1rem;
+      margin: 0 0 10px;
+    }
+
+    /* Grammar & Chunks */
+    .item-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .sub-item {
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+    }
+    .sub-item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .sub-item strong {
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .sub-item .ex {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .star-btn {
+      background: transparent;
+      font-size: 1.2rem;
+      line-height: 1;
+      padding: 2px 6px;
+      color: #94a3b8;
+    }
+    .star-btn.saved { color: #eab308; }
+
+    /* Cross-cultural */
+    .contrast-de {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-left: 3px solid var(--primary);
+      background: var(--primary-soft);
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+
+    /* Footer Action Bar */
+    .footer-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex;
+      justify-content: center;
+    }
+    .footer-inner {
+      width: 100%;
+      max-width: 720px;
+      display: flex;
+      gap: 10px;
+    }
+    .btn-primary {
+      flex: 1;
+      padding: 11px 16px;
+      font-weight: 700;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.95rem;
+    }
+    .btn-primary.done {
+      background: var(--success-soft);
+      color: var(--success);
+      border: 1px solid #a7f3d0;
+    }
+    .btn-secondary {
+      padding: 11px 14px;
+      font-weight: 600;
+      background: var(--surface-muted);
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--text-muted);
+    }
+    .error-msg {
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <h1>德文哲學每日微學習</h1>
+        <span>B1–B2 Daily Philosophy Digest</span>
+      </div>
+      <div class="stats">
+        <div class="pill streak" id="streakPill">🔥 0 天</div>
+        <button class="pill" id="exportBtn" title="匯出已收藏詞塊為 Anki CSV">
+          ★ <span id="savedCount">0</span> 匯出
+        </button>
+      </div>
+    </header>
+
+    <nav class="nav-bar" id="navBar" style="display:none;">
+      <button class="btn-icon" id="prevBtn">←</button>
+      <select id="daySelect"></select>
+      <button class="btn-icon" id="nextBtn">→</button>
+    </nav>
+
+    <main id="content">
+      <div class="empty-state">正在載入今日課程...</div>
+    </main>
+  </div>
+
+  <div class="footer-bar" id="footerBar" style="display:none;">
+    <div class="footer-inner">
+      <button class="btn-primary" id="markDoneBtn">標記今日已讀完</button>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEYS = {
+      SAVED_CHUNKS: 'phil_de_saved_chunks_v1',
+      COMPLETED_DAYS: 'phil_de_completed_days_v1',
+      STREAK: 'phil_de_streak_v1'
+    };
+
+    let indexData = { days: [], latest_day: 0 };
+    let currentDayIdx = -1;
+    let currentLesson = null;
+
+    // LocalStorage Helpers
+    const getJSON = (key, fallback) => {
+      try {
+        const val = localStorage.getItem(key);
+        return val ? JSON.parse(val) : fallback;
+      } catch {
+        return fallback;
+      }
+    };
+    const setJSON = (key, val) => localStorage.setItem(key, JSON.stringify(val));
+
+    // TTS Helper
+    function speakGerman(text) {
+      if (!('speechSynthesis' in window)) {
+        alert('您的瀏覽器不支援語音朗讀功能。');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'de-DE';
+      utter.rate = 0.92;
+      const voices = window.speechSynthesis.getVoices();
+      const deVoice = voices.find(v => v.lang.startsWith('de-DE'))
+                   || voices.find(v => v.lang.startsWith('de-CH'))
+                   || voices.find(v => v.lang.startsWith('de'));
+      if (deVoice) utter.voice = deVoice;
+      window.speechSynthesis.speak(utter);
+    }
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+
+    // Streak & Completion
+    function updateStreakUI() {
+      const completed = getJSON(STORAGE_KEYS.COMPLETED_DAYS, []);
+      const streakData = getJSON(STORAGE_KEYS.STREAK, { count: 0, lastDate: null });
+      document.getElementById('streakPill').textContent = `🔥 ${streakData.count} 天`;
+
+      const doneBtn = document.getElementById('markDoneBtn');
+      if (currentLesson && completed.includes(currentLesson.day)) {
+        doneBtn.textContent = '✓ 今日已讀完';
+        doneBtn.classList.add('done');
+      } else {
+        doneBtn.textContent = '標記今日已讀完';
+        doneBtn.classList.remove('done');
+      }
+    }
+
+    function markCurrentDayDone() {
+      if (!currentLesson) return;
+      const completed = new Set(getJSON(STORAGE_KEYS.COMPLETED_DAYS, []));
+      if (completed.has(currentLesson.day)) return;
+
+      completed.add(currentLesson.day);
+      setJSON(STORAGE_KEYS.COMPLETED_DAYS, Array.from(completed));
+
+      const today = new Date().toISOString().slice(0, 10);
+      const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+      const streakData = getJSON(STORAGE_KEYS.STREAK, { count: 0, lastDate: null });
+
+      if (streakData.lastDate === today) {
+        // already counted today
+      } else if (streakData.lastDate === yesterday) {
+        streakData.count += 1;
+        streakData.lastDate = today;
+      } else {
+        streakData.count = 1;
+        streakData.lastDate = today;
+      }
+      setJSON(STORAGE_KEYS.STREAK, streakData);
+      updateStreakUI();
+    }
+
+    // Saved Chunks & Anki Export
+    function getSavedChunks() {
+      return getJSON(STORAGE_KEYS.SAVED_CHUNKS, []);
+    }
+
+    function updateSavedCount() {
+      document.getElementById('savedCount').textContent = getSavedChunks().length;
+    }
+
+    function toggleSaveChunk(chunk, meta) {
+      let saved = getSavedChunks();
+      const idx = saved.findIndex(c => c.chunk_de === chunk.chunk_de);
+      if (idx >= 0) {
+        saved.splice(idx, 1);
+      } else {
+        saved.push({
+          ...chunk,
+          philosopher: meta.philosopher,
+          day: meta.day
+        });
+      }
+      setJSON(STORAGE_KEYS.SAVED_CHUNKS, saved);
+      updateSavedCount();
+      return idx < 0;
+    }
+
+    function exportAnkiCSV() {
+      const saved = getSavedChunks();
+      if (!saved.length) {
+        alert('尚未收藏任何詞塊。點擊詞塊右側的 ★ 即可加入收藏。');
+        return;
+      }
+      const esc = (s) => `"${String(s || '').replace(/"/g, '""')}"`;
+      const header = ['Front', 'Back', 'Tags'].join(',');
+      const rows = saved.map(c => {
+        const front = `${c.chunk_de}\n${c.example_de}`;
+        const back = `${c.meaning_zh}\n${c.example_zh}\n— ${c.philosopher} (Day ${c.day})`;
+        const tags = `german_philosophy day_${c.day}`;
+        return [esc(front), esc(back), esc(tags)].join(',');
+      });
+      const csv = '\uFEFF' + [header, ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `german_philosophy_anki_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    // HTML Escape
+    function escHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Render Lesson
+    function renderLesson(lesson) {
+      currentLesson = lesson;
+      const savedChunks = getSavedChunks();
+      const savedSet = new Set(savedChunks.map(c => c.chunk_de));
+
+      const grammarHtml = (lesson.grammar_points || []).map(g => `
+        <div class="sub-item">
+          <strong>${escHtml(g.structure)}</strong>
+          <div class="ex"><em>${escHtml(g.example_from_quote)}</em></div>
+          <div class="ex" style="color:var(--text);">${escHtml(g.explanation_zh)}</div>
+        </div>
+      `).join('');
+
+      const chunksHtml = (lesson.lexical_chunks || []).map((c, i) => {
+        const isSaved = savedSet.has(c.chunk_de);
+        return `
+          <div class="sub-item">
+            <div class="sub-item-head">
+              <div>
+                <strong>${escHtml(c.chunk_de)}</strong>
+                <div class="ex" style="color:var(--text);">${escHtml(c.meaning_zh)}</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:4px;">
+                <button class="btn-icon" data-tts="${escHtml(c.chunk_de)}" title="朗讀詞塊">🔊</button>
+                <button class="star-btn ${isSaved ? 'saved' : ''}" data-chunk-idx="${i}" title="收藏詞塊">${isSaved ? '★' : '☆'}</button>
+              </div>
+            </div>
+            <div class="ex"><em>${escHtml(c.example_de)}</em></div>
+            <div class="ex">${escHtml(c.example_zh)}</div>
+          </div>
+        `;
+      }).join('');
+
+      const cc = lesson.cross_cultural || {};
+      const ex = lesson.micro_exercise || {};
+
+      document.getElementById('content').innerHTML = `
+        <section class="card">
+          <div class="card-meta">
+            <span class="badge ${lesson.is_review_day ? 'review' : ''}">
+              Week ${lesson.week} · Day ${lesson.day}${lesson.is_review_day ? ' · 週日回顧' : ''}
+            </span>
+            <span style="font-size:0.8rem;color:var(--text-muted);">${escHtml(lesson.date)}</span>
+          </div>
+          <p class="theme-title">${escHtml(lesson.philosopher)} — <strong>${escHtml(lesson.theme_de)}</strong> (${escHtml(lesson.theme_zh)})</p>
+          <p class="quote-de">„${escHtml(lesson.quote_de)}“</p>
+          <div class="quote-source">— ${escHtml(lesson.quote_source)}</div>
+          <div class="card-actions">
+            <button class="btn-tts" data-tts="${escHtml(lesson.quote_de)}">🔊 朗讀金句</button>
+          </div>
+          <div class="reveal-box" data-reveal="true">
+            <div class="hint">點擊顯示中文翻譯</div>
+            <div class="content">${escHtml(lesson.quote_zh)}</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-title">
+            <span>哲學白話文 (B1–B2)</span>
+            <button class="btn-tts" data-tts="${escHtml(lesson.plain_explanation_de)}">🔊 朗讀</button>
+          </div>
+          <p class="plain-de">${escHtml(lesson.plain_explanation_de)}</p>
+          <div class="reveal-box" data-reveal="true">
+            <div class="hint">點擊顯示中文理解</div>
+            <div class="content">${escHtml(lesson.plain_explanation_zh)}</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-title"><span>語法透視</span></div>
+          <div class="item-list">${grammarHtml}</div>
+        </section>
+
+        <section class="card">
+          <div class="section-title"><span>核心詞塊 (點擊 ★ 收藏匯出 Anki)</span></div>
+          <div class="item-list">${chunksHtml}</div>
+        </section>
+
+        <section class="card">
+          <div class="section-title">
+            <span>跨文化對照：${escHtml(cc.culture)} — ${escHtml(cc.concept)}</span>
+            <button class="btn-icon" data-tts="${escHtml(cc.contrast_sentence_de)}" title="朗讀對比句">🔊</button>
+          </div>
+          <div style="font-size:0.95rem;">${escHtml(cc.comparison_zh)}</div>
+          <div class="contrast-de">${escHtml(cc.contrast_sentence_de)}</div>
+        </section>
+
+        <section class="card">
+          <div class="section-title"><span>每日 1 分鐘微練習</span></div>
+          <div style="font-size:0.9rem;color:var(--text-muted);margin-bottom:6px;">${escHtml(ex.prompt_zh)}</div>
+          <div style="font-size:1rem;font-weight:600;margin-bottom:8px;">${escHtml(ex.question_de)}</div>
+          <div class="reveal-box" data-reveal="true">
+            <div class="hint">點擊查看參考解答與說明</div>
+            <div class="content">
+              <strong>${escHtml(ex.answer_de)}</strong><br/>
+              <span style="color:var(--text-muted);font-size:0.9rem;">${escHtml(ex.explanation_zh)}</span>
+            </div>
+          </div>
+        </section>
+      `;
+
+      // Bind reveal boxes
+      document.querySelectorAll('[data-reveal="true"]').forEach(box => {
+        box.addEventListener('click', () => box.classList.add('revealed'));
+      });
+
+      // Bind TTS buttons
+      document.querySelectorAll('[data-tts]').forEach(btn => {
+        btn.addEventListener('click', () => speakGerman(btn.getAttribute('data-tts')));
+      });
+
+      // Bind Star buttons
+      document.querySelectorAll('[data-chunk-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-chunk-idx'));
+          const chunk = lesson.lexical_chunks[idx];
+          const nowSaved = toggleSaveChunk(chunk, lesson);
+          btn.classList.toggle('saved', nowSaved);
+          btn.textContent = nowSaved ? '★' : '☆';
+        });
+      });
+
+      document.getElementById('footerBar').style.display = 'flex';
+      updateStreakUI();
+    }
+
+    async function loadDayByIndex(idx) {
+      if (idx < 0 || idx >= indexData.days.length) return;
+      currentDayIdx = idx;
+      const entry = indexData.days[idx];
+      document.getElementById('daySelect').value = String(idx);
+      document.getElementById('prevBtn').disabled = idx === 0;
+      document.getElementById('nextBtn').disabled = idx === indexData.days.length - 1;
+
+      try {
+        const res = await fetch(`data/lessons/${entry.file}?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const lesson = await res.json();
+        renderLesson(lesson);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (err) {
+        document.getElementById('content').innerHTML = `
+          <div class="error-msg">無法載入課程檔案 <code>${escHtml(entry.file)}</code>：${escHtml(err.message)}</div>
+        `;
+      }
+    }
+
+    async function init() {
+      updateSavedCount();
+      updateStreakUI();
+
+      document.getElementById('exportBtn').addEventListener('click', exportAnkiCSV);
+      document.getElementById('markDoneBtn').addEventListener('click', markCurrentDayDone);
+      document.getElementById('prevBtn').addEventListener('click', () => loadDayByIndex(currentDayIdx - 1));
+      document.getElementById('nextBtn').addEventListener('click', () => loadDayByIndex(currentDayIdx + 1));
+      document.getElementById('daySelect').addEventListener('change', (e) => loadDayByIndex(Number(e.target.value)));
+
+      try {
+        const res = await fetch(`data/lessons/index.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        indexData = await res.json();
+
+        if (!indexData.days || indexData.days.length === 0) {
+          document.getElementById('content').innerHTML = `
+            <div class="empty-state">
+              <p><strong>目前還沒有已生成的課程。</strong></p>
+              <p>請先到 GitHub Actions 手動執行一次 <code>Daily German Philosophy Generator</code>，完成後重新整理此頁面。</p>
+            </div>
+          `;
+          return;
+        }
+
+        const select = document.getElementById('daySelect');
+        select.innerHTML = indexData.days.map((d, i) =>
+          `<option value="${i}">Day ${d.day} · ${escHtml(d.philosopher)} (${escHtml(d.theme_de)})</option>`
+        ).join('');
+        document.getElementById('navBar').style.display = 'flex';
+
+        await loadDayByIndex(indexData.days.length - 1);
+      } catch (err) {
+        document.getElementById('content').innerHTML = `
+          <div class="error-msg">
+            讀取 <code>data/lessons/index.json</code> 失敗（${escHtml(err.message)}）。<br/>
+            若是本機開啟，請透過 HTTP server 啟動（例如 <code>python3 -m http.server</code>）而非直接雙擊 HTML。
+          </div>
+        `;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
