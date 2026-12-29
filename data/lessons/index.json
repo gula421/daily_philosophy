@@ -7,7 +7,15 @@
       "philosopher": "Friedrich Nietzsche",
       "theme_de": "Selbstüberwindung",
       "file": "day_001.json"
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "date": "2026-12-29",
+      "philosopher": "Friedrich Nietzsche",
+      "theme_de": "Selbstüberwindung",
+      "file": "day_002.json"
     }
   ],
-  "latest_day": 1
+  "latest_day": 2
 }

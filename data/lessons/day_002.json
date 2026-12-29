@@ -1,0 +1,59 @@
+{
+  "day": 2,
+  "week": 1,
+  "is_review_day": false,
+  "date": "2026-12-29",
+  "philosopher": "Friedrich Nietzsche",
+  "theme_de": "Selbstüberwindung",
+  "theme_zh": "自我超越",
+  "quote_de": "Du sollst der werden, der du bist!",
+  "quote_source": "Also sprach Zarathustra",
+  "quote_zh": "你必須成為你自己！",
+  "plain_explanation_de": "Nietzsche fordert uns auf, unsere Bequemlichkeit zu überwinden. Wer immer nur tut, was andere wollen, lebt nicht wirklich selbstbestimmt. Nur durch ständige innere Kämpfe werden wir zu echten Persönlichkeiten.",
+  "plain_explanation_zh": "尼采呼籲我們克服舒適圈。如果總是做別人希望的事，我們就不是真正自主地生活。唯有透過不斷的內在搏鬥，我們才能成為真正的個人。",
+  "grammar_points": [
+    {
+      "structure": "Modalverb 'sollst' als Pflicht",
+      "example_from_quote": "Du sollst der werden...",
+      "explanation_zh": "「sollst」在這裡表達強烈的道德要求或命運般的使命，不是指客觀規則，而是指向自我實現的呼喚。"
+    },
+    {
+      "structure": "Relativpronomen im Akkusativ",
+      "example_from_quote": "...der du bist!",
+      "explanation_zh": "「der」作為關係代名詞，指代前面的「der」（那個男人／那個人），並在子句中作動詞「bist」的表語（Nominativ）。"
+    }
+  ],
+  "lexical_chunks": [
+    {
+      "chunk_de": "sich (Akk.) überwinden",
+      "meaning_zh": "克服自己、戰勝惰性",
+      "example_de": "Jeden Morgen muss ich mich überwinden, früh aufzustehn.",
+      "example_zh": "每天早上我都必須克服惰性，早早起床。"
+    },
+    {
+      "chunk_de": "die Bequemlichkeit (f.)",
+      "meaning_zh": "舒適、安逸、惰性",
+      "example_de": "Man darf nicht aus Bequemlichkeit auf seine Ziele verzichten.",
+      "example_zh": "人不能因為貪圖安逸而放棄自己的目標。"
+    },
+    {
+      "chunk_de": "werden zu (Dat.)",
+      "meaning_zh": "變成、轉化為",
+      "example_de": "Mit harter Arbeit wird er zu einem großen Denker.",
+      "example_zh": "透過刻苦的努力，他成為了一位偉大的思想家。"
+    }
+  ],
+  "cross_cultural": {
+    "culture": "Zeng / 禪宗",
+    "concept": "見性成佛 (Die eigene Natur erkennen)",
+    "comparison_zh": "尼采的「成為你自己」強調透過意志與張力去戰勝現狀；而禪宗的「見性」則是透過放下小我與思維，直指生命的本源。兩者皆指向超越既定的自我，但路徑一動一靜。",
+    "contrast_sentence_de": "Nietzsche kämpft für das wahre Selbst, während Zen im Nicht-Handeln die Erleuchtung findet."
+  },
+  "micro_exercise": {
+    "prompt_zh": "請使用反身動詞「sich überwinden」填入正確的變化形，完成句子：",
+    "question_de": "Wenn wir erfolgreich sein wollen, müssen wir _________.",
+    "answer_de": "uns überwinden",
+    "explanation_zh": "主詞是「wir」，因此反身代名詞必須使用「uns」，動詞維持原形放在句尾。"
+  },
+  "generated_by": "gemini-3.5-flash-lite"
+}
