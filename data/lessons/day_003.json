@@ -1,0 +1,59 @@
+{
+  "day": 3,
+  "week": 1,
+  "is_review_day": false,
+  "date": "2026-12-29",
+  "philosopher": "Friedrich Nietzsche",
+  "theme_de": "Selbstüberwindung",
+  "theme_zh": "自我超越",
+  "quote_de": "Fliehe, mein Freund, in deine Einsamkeit!",
+  "quote_source": "Also sprach Zarathustra",
+  "quote_zh": "逃吧，我的朋友，逃進你的孤獨中去！",
+  "plain_explanation_de": "Nietzsche glaubt, dass Einsamkeit notwendig für persönliches Wachstum ist. Wer seine eigene Stärke finden will, muss sich von den Erwartungen anderer befreien. In der Stille lernt man, sich selbst zu überwinden.",
+  "plain_explanation_zh": "尼采認為，孤獨是個人成長所必需的。想要找到自己力量的人，必須擺脫他人的期待。在平靜之中，人們才能學會超越自我。",
+  "grammar_points": [
+    {
+      "structure": "Imperativ (du-Form)",
+      "example_from_quote": "Fliehe, mein Freund!",
+      "explanation_zh": "德語單數第二人稱（du）的祈使句通常省略代詞 du 並去掉字尾 -en，用於表示強烈的呼籲或指令。"
+    },
+    {
+      "structure": "Reflexivpronomen im Akkusativ",
+      "example_from_quote": "sich selbst überwinden",
+      "explanation_zh": "反身動詞與反身代詞（sich）連用，表示動作作用回主詞本身。「sich überwinden」意為超越或克服自己。"
+    }
+  ],
+  "lexical_chunks": [
+    {
+      "chunk_de": "in die Einsamkeit fliehen",
+      "meaning_zh": "逃往孤獨之中",
+      "example_de": "Manchmal muss man in die Einsamkeit fliehen, um Klarheit zu finden.",
+      "example_zh": "有時候人必須逃往孤獨中，才能找到清明。"
+    },
+    {
+      "chunk_de": "sich (Akk.) von etw. (Dat.) befreien",
+      "meaning_zh": "從……中擺脫/解放自己",
+      "example_de": "Er möchte sich von fremden Erwartungen befreien.",
+      "example_zh": "他想要擺脫他人的期待。"
+    },
+    {
+      "chunk_de": "etw. (Akk.) überwinden",
+      "meaning_zh": "戰勝/克服某事物",
+      "example_de": "Um zu wachsen, muss man seine Ängste überwinden.",
+      "example_zh": "為了成長，人必須克服自己的恐懼。"
+    }
+  ],
+  "cross_cultural": {
+    "culture": "Zen-Buddhismus",
+    "concept": "無我與見性",
+    "comparison_zh": "尼采主張在孤獨中磨練鍛造強大的「自我」與生命的生命意志；而禪宗的孤獨與獨坐則是為了放下對「自我」的執著（無我），進而頓悟本性（見性）。兩者皆重視獨處的養分，但一著重強化意志，一著重卸下執著。",
+    "contrast_sentence_de": "Während Nietzsche das Ego in der Einsamkeit stärken will, sucht der Zen-Buddhismus das Loslassen des Egos."
+  },
+  "micro_exercise": {
+    "prompt_zh": "請將句型「Du musst in deine Einsamkeit fliehen.」改寫為單數第二人稱（du）的祈使句。",
+    "question_de": "Rewrite as Imperativ: Du musst in deine Einsamkeit fliehen. -> _____!",
+    "answer_de": "Fliehe in deine Einsamkeit!",
+    "explanation_zh": "祈使句單數第二人稱需去掉主詞 du 與動詞字尾 -n (fliehen -> fliehe)，並保留句末驚嘆號。"
+  },
+  "generated_by": "gemini-3.5-flash"
+}
