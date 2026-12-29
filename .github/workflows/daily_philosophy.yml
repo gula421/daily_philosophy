@@ -1,10 +1,7 @@
 name: Daily German Philosophy Generator
 
 on:
-  schedule:
-    # 每天 UTC 05:00 (CET 06:00 / CEST 07:00) 自動執行
-    - cron: '15 4 * * *'
-  workflow_dispatch: # 允許你在 GitHub 介面手動觸發測試
+  workflow_dispatch: # 只允許透過手動或外部 API (cron-job.org) 觸發
 
 permissions:
   contents: write
