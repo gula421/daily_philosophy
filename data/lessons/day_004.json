@@ -1,0 +1,59 @@
+{
+  "day": 4,
+  "week": 1,
+  "is_review_day": false,
+  "date": "2026-12-30",
+  "philosopher": "Friedrich Nietzsche",
+  "theme_de": "Selbstüberwindung und unabhängiges Denken",
+  "theme_zh": "自我超越與獨立思考",
+  "quote_de": "Werde, der du bist! Schaffe deine eigenen Werte und überwinde dich selbst.",
+  "quote_source": "Also sprach Zarathustra",
+  "quote_zh": "成為你自己！創造屬於你自己的價值，並超越你自己。",
+  "plain_explanation_de": "Nietzsche fordert uns auf, traditionelle Werte zu hinterfragen und eigene Ideale zu entwickeln. Man muss sich ständig selbst überwinden, um geistig zu wachsen. Nur so wird man eine wirklich unabhängige Persönlichkeit.",
+  "plain_explanation_zh": "尼采呼籲我們質疑傳統價值觀，並發展出屬於自己的理想。人必須不斷自我超越，才能在精神上成長。唯有如此，才能成為一個真正獨立的人格。",
+  "grammar_points": [
+    {
+      "structure": "Imperativ (祈使句)",
+      "example_from_quote": "Werde, der du bist! / überwinde dich selbst",
+      "explanation_zh": "動詞 werden 與 überwinden 的第二人稱單數 (du) 祈使句分別為 «Werde!» 與 «Überwinde!»，常用於給予強烈的哲學號召或指令。"
+    },
+    {
+      "structure": "Reflexivverb (反身動詞)",
+      "example_from_quote": "überwinde dich selbst",
+      "explanation_zh": "動詞 sich überwinden (超越自己) 搭配反身代名詞 dich (Akkusativ)，加上 selbst 可以加強「靠自己力量克制或超越」的語氣。"
+    }
+  ],
+  "lexical_chunks": [
+    {
+      "chunk_de": "sich (Akk.) überwinden",
+      "meaning_zh": "克服/超越自己",
+      "example_de": "Man muss sich täglich überwinden, um neue Ziele zu erreichen.",
+      "example_zh": "為了達成新目標，人每天都必須超越自己。"
+    },
+    {
+      "chunk_de": "Werte hinterfragen",
+      "meaning_zh": "反思/質疑價值觀",
+      "example_de": "Ein unabhängiger Denker muss gelernte Werte hinterfragen.",
+      "example_zh": "獨立思考者必須反思習得的價值觀。"
+    },
+    {
+      "chunk_de": "aus eigener Kraft",
+      "meaning_zh": "憑藉自身的努力",
+      "example_de": "Er erschafft seine Weltanschauung aus eigener Kraft.",
+      "example_zh": "他憑藉自己的力量塑造自己的世界觀。"
+    }
+  ],
+  "cross_cultural": {
+    "culture": "Zen-Buddhismus",
+    "concept": "Anatta (無我) und Satori (見性)",
+    "comparison_zh": "尼采主張透過「自我超越」重塑個體價值與強大自我；相較之下，禪宗的「無我」主張放下對小我的執著，透過「見性」直指本心。兩者皆追求破除教條與盲從，但尼采走的是強化個體主體性的道路，禪宗則是超越個體界限的解脫。",
+    "contrast_sentence_de": "Während Nietzsche das Individuum durch Selbstüberwindung stärken will, sucht der Zen-Buddhismus die Befreiung vom Ego."
+  },
+  "micro_exercise": {
+    "prompt_zh": "請將括號內的動詞改寫為單數第二人稱（du）的祈使句形式：",
+    "question_de": "(überwinden) ______ dich selbst und schaffe deine eigenen Werte!",
+    "answer_de": "Überwinde",
+    "explanation_zh": "überwinden 的第二人稱單數 (du) 祈使句保留字根並加上 -e，形成 «Überwinde!»。"
+  },
+  "generated_by": "gemini-3.5-flash"
+}
