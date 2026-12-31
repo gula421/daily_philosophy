@@ -1,0 +1,59 @@
+{
+  "day": 5,
+  "week": 1,
+  "is_review_day": false,
+  "date": "2026-12-31",
+  "philosopher": "Friedrich Nietzsche",
+  "theme_de": "Selbstüberwindung",
+  "theme_zh": "自我超越",
+  "quote_de": "Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.",
+  "quote_source": "Also sprach Zarathustra",
+  "quote_zh": "你心中必須仍有混亂，方能孕育出一顆跳舞的星星。",
+  "plain_explanation_de": "Nietzsche fordert uns auf, unsere inneren Konflikte nicht zu unterdrücken. Stattdessen sollen wir das innere Chaos annehmen und in schöpferische Kraft verwandeln. Nur durch diese schwere Selbstüberwindung wird unser Leben kunstvoll und lebendig.",
+  "plain_explanation_zh": "尼采要求我們不要壓抑內心的衝突。相反地，我們應該接受內在的混亂，並將其轉化為創造力。唯有透過這場艱難的自我超越，我們的人生才能變得充滿藝術感與生命力。",
+  "grammar_points": [
+    {
+      "structure": "Modalverb 'müssen' im Satzinneren",
+      "example_from_quote": "Man muss noch Chaos in sich haben...",
+      "explanation_zh": "使用不定代名詞 man 搭配情態動詞 müssen，表達普遍的義務或必然性。此處意指「人們必須在自身內部保有混亂」。"
+    },
+    {
+      "structure": "Reflexivpronomen 'sich' (Dativ/Akkusativ)",
+      "example_from_quote": "...um einen tanzenden Stern gebären zu können.",
+      "explanation_zh": "句中的 in sich haben 運用了反身代名詞，用來指稱主體內在的狀態，強調心靈內部的收納與整合。"
+    }
+  ],
+  "lexical_chunks": [
+    {
+      "chunk_de": "das Chaos in sich haben",
+      "meaning_zh": "內心保有混亂（蘊含潛能）",
+      "example_de": "Wer Großes schaffen will, muss oft das Chaos in sich haben.",
+      "example_zh": "想要成就偉大事物的人，內心往往必須具備混亂與張力。"
+    },
+    {
+      "chunk_de": "sich (Akk.) überwinden",
+      "meaning_zh": "克服自己、自我超越",
+      "example_de": "Durch den Sport lernt man, sich jeden Tag zu überwinden.",
+      "example_zh": "透過運動，人們學會每天超越自己。"
+    },
+    {
+      "chunk_de": "etwas (Akk.) gebären",
+      "meaning_zh": "孕育、產出（引申為創作）",
+      "example_de": "Die Krise hat neue Ideen gebären können.",
+      "example_zh": "這場危機孕育出了新的點子。"
+    }
+  ],
+  "cross_cultural": {
+    "culture": "Zeh-Buddhismus",
+    "concept": "見性成佛 (Wahrnehmung der eigenen Natur)",
+    "comparison_zh": "尼采強調擁抱混亂與自我超越來創造星辰（外顯的生命力昇華）；而禪宗則透過觀照內心、放下對立的執著來見性（內斂的覺悟）。兩者皆指向「從混亂與自我執著中解脫」，但方向一為擴張創發，一為歸於空無。",
+    "contrast_sentence_de": "Während Nietzsche das innere Chaos schöpferisch umarmt, sucht der Zen-Buddhismus die Erleuchtung in der absoluten Stille."
+  },
+  "micro_exercise": {
+    "prompt_zh": "請填入適當的反身動詞形式（以 sich überwinden 為例），完成尼采風格的激勵句子：",
+    "question_de": "Man muss _________ (reflexiv), um stärker zu werden.",
+    "answer_de": "sich überwinden",
+    "explanation_zh": "句型結構為 man + muss + 反身動詞原形。sich überwinden 在此句中指「必須克服自我」，以變得更強大。"
+  },
+  "generated_by": "gemini-3.5-flash-lite"
+}
