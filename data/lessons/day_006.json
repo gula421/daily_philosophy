@@ -1,0 +1,59 @@
+{
+  "day": 6,
+  "week": 1,
+  "is_review_day": false,
+  "date": "2027-01-01",
+  "philosopher": "Friedrich Nietzsche",
+  "theme_de": "Selbstüberwindung",
+  "theme_zh": "自我超越",
+  "quote_de": "Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.",
+  "quote_source": "Also sprach Zarathustra",
+  "quote_zh": "你的內心必須還有混亂，才能孕育出一顆跳舞的星星。",
+  "plain_explanation_de": "Nietzsche sagt, dass wir unsere inneren Konflikte und Schwächen akzeptieren müssen. Aus diesem scheinbaren Chaos entsteht wahre kreative Kraft. Wir sollen uns selbst überwinden und stärker werden.",
+  "plain_explanation_zh": "尼采說我們必須接受內心的衝突與脆弱。從這種看似混亂的狀態中，會誕生真正的創造力。我們應該超越自我並變得更強大。",
+  "grammar_points": [
+    {
+      "structure": "Modalverb 'müssen' im Satzinneren",
+      "example_from_quote": "Man muss noch Chaos in sich haben...",
+      "explanation_zh": "表示客觀的必要性或強烈建議，句尾搭配原形動詞 (haben)。"
+    },
+    {
+      "structure": "Reflexivpronomen 'sich' (Akkusativ)",
+      "example_from_quote": "...um einen tanzenden Stern gebären zu können.",
+      "explanation_zh": "代名詞 sich 指代主詞，在此句中對應不定代詞 man，表示「在自己之內」。"
+    }
+  ],
+  "lexical_chunks": [
+    {
+      "chunk_de": "Chaos in sich (Akk.) haben",
+      "meaning_zh": "內心充滿混亂/矛盾",
+      "example_de": "Manchmal hat man viel Chaos in sich.",
+      "example_zh": "有時候人的內心會有很多混亂。"
+    },
+    {
+      "chunk_de": "sich (Akk.) überwinden",
+      "meaning_zh": "克服自己、自我超越",
+      "example_de": "Er muss sich jeden Tag überwinden.",
+      "example_zh": "他每天都必須戰勝自己。"
+    },
+    {
+      "chunk_de": "etwas (Akk.) gebären",
+      "meaning_zh": "孕育、產出某物",
+      "example_de": "Die Krise kann neue Ideen gebären.",
+      "example_zh": "危機可以孕育出新的點子。"
+    }
+  ],
+  "cross_cultural": {
+    "culture": "禪宗",
+    "concept": "無我與見性",
+    "comparison_zh": "西方尼采的「自我超越」強調透過與內在混亂搏鬥來激發巨大能量；而東方禪宗則透過放下小我、觀照本心（見性）來達到解脫。兩者皆指向痛苦是心靈轉化的關鍵契機。",
+    "contrast_sentence_de": "Während Nietzsche den Kampf zur Selbstüberwindung sucht, findet der Zen-Buddhismus die Erleuchtung im Loslassen."
+  },
+  "micro_exercise": {
+    "prompt_zh": "請填入適當的反身代名詞 (sich) 或動詞，完成尼采式的自我激勵句子。",
+    "question_de": "Du musst ____________ (selbst) überwinden, um stark zu werden.",
+    "answer_de": "dich",
+    "explanation_zh": "sich überwinden 是反身動詞，主詞是 Du，因此反身代名詞需使用第二格的 sich 對應之 Akk. 形式 dich。"
+  },
+  "generated_by": "gemini-3.5-flash-lite"
+}
