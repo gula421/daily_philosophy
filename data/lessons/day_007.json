@@ -1,0 +1,59 @@
+{
+  "day": 7,
+  "week": 1,
+  "is_review_day": true,
+  "date": "2027-01-02",
+  "philosopher": "Friedrich Nietzsche",
+  "theme_de": "Selbstüberwindung und Lebenswille",
+  "theme_zh": "自我超越與生命的意志",
+  "quote_de": "Du sollst der werden, der du bist!",
+  "quote_source": "Also sprach Zarathustra",
+  "quote_zh": "你要成為你自己！",
+  "plain_explanation_de": "Diese Woche haben wir den Willen zur Macht und die Selbstüberwindung kennengelernt. Nietzsche fordert uns auf, unsere eigenen Grenzen aktiv zu überwinden. Nur durch diesen ständigen inneren Kampf wachsen wir und finden zu unserer wahren Natur.",
+  "plain_explanation_zh": "這週我們認識了權力意志與自我超越。尼采敦促我們積極克服自己的界限。唯有透過這場持續的內在奮鬥，我們才能成長並尋找真正的本性。",
+  "grammar_points": [
+    {
+      "structure": "Modalverb 'sollen' für moralische Pflicht",
+      "example_from_quote": "Du sollst der werden...",
+      "explanation_zh": "使用 'sollen' 來表達一種內在的命令或崇高的命運使命，此處並非外在義務，而是生命意志的呼喚。"
+    },
+    {
+      "structure": "Zwei-Teilige Infinitivgruppe mit 'zu'",
+      "example_from_quote": "...der du bist!",
+      "explanation_zh": "關係代名詞 'der' 引導形容子句修飾前面的指示代名詞，動詞置於句尾，呈現德文經典的句型結構。"
+    }
+  ],
+  "lexical_chunks": [
+    {
+      "chunk_de": "sich (Akk.) überwinden",
+      "meaning_zh": "克服自己、自我超越",
+      "example_de": "Man muss sich oft selbst überwinden, um neue Ziele zu erreichen.",
+      "example_zh": "人們經常必須克服自己，才能達成新的目標。"
+    },
+    {
+      "chunk_de": "der Wille zur Macht",
+      "meaning_zh": "權力意志",
+      "example_de": "Der Wille zur Macht treibt den Menschen zum Handeln an.",
+      "example_zh": "權力意志驅使人類採取行動。"
+    },
+    {
+      "chunk_de": "grenzenlos wachsen",
+      "meaning_zh": "無界限地成長",
+      "example_de": "Durch schwere Zeiten können wir innerlich wachsen.",
+      "example_zh": "透過艱難的時刻，我們能在內心成長。"
+    }
+  ],
+  "cross_cultural": {
+    "culture": "Zen-Buddhismus",
+    "concept": "Mushin (無心) und Selbstüberwindung",
+    "comparison_zh": "尼采的「自我超越」強調透過意志與衝突來塑造強大的自我；而禪宗的「無我」則主張放下執著、消融自我。兩者看似對立，卻同樣追求打破既有框架，達到精神上的自由與覺悟。",
+    "contrast_sentence_de": "Während Nietzsche den starken Willen fordert, sucht der Zen-Buddhismus die Leere des Geistes."
+  },
+  "micro_exercise": {
+    "prompt_zh": "請用括號中的反身動詞與適當的格位完成句子（填空題）：",
+    "question_de": "Um erfolgreich zu sein, muss jeder ________ (sich überwinden).",
+    "answer_de": "sich überwinden",
+    "explanation_zh": "反身動詞 'sich überwinden' 的反身代名詞在第三人稱單數 'jeder' 時依然保持 'sich'（第四格）。"
+  },
+  "generated_by": "gemini-3.5-flash-lite"
+}
